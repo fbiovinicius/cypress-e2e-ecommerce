@@ -1,0 +1,38 @@
+{
+  "validUser": {
+    "name": "Test User",
+    "email": "testuser_cypress@example.com",
+    "password": "TestPassword123!",
+    "birthDay": "15",
+    "birthMonth": "June",
+    "birthYear": "1995",
+    "firstName": "Test",
+    "lastName": "User",
+    "address": "123 Test Street",
+    "country": "United States",
+    "state": "California",
+    "city": "Los Angeles",
+    "zipcode": "90001",
+    "mobile": "5551234567"
+  },
+  "invalidUser": {
+    "email": "wrong@example.com",
+    "password": "wrongpassword"
+  },
+  "newUser": {
+    "name": "New Cypress User",
+    "email": "newcypressuser@example.com",
+    "password": "NewPass123!",
+    "birthDay": "10",
+    "birthMonth": "March",
+    "birthYear": "1998",
+    "firstName": "New",
+    "lastName": "Cypress",
+    "address": "456 Cypress Ave",
+    "country": "United States",
+    "state": "New York",
+    "city": "New York",
+    "zipcode": "10001",
+    "mobile": "5559876543"
+  }
+}
